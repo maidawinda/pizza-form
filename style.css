@@ -1,0 +1,124 @@
+/* Global Stayle */
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f3f4f8; 
+color: #333;
+line-height: 1.6;
+text-align: center;
+}
+
+header {
+background-color: #7ba3ee;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+header h1 {
+margin: 0;
+}
+
+header p {
+font-style: italic;
+margin-top: 5px;
+ }
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 10px;
+ }
+
+nav a:hover {
+text-decoration: underline;
+}
+section {
+padding: 20px;
+text-align: center;
+}
+
+section h2 {
+color: #aabaee;
+text-align: center;
+}
+
+li {
+list-style: inside;
+ }
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+text-align: center;
+}
+
+table, th, td {
+border: 1px solid #6cc5e8;
+ }
+
+th, td {
+padding: 12px;
+text-align: center;
+}
+
+thead {
+background-color: #b8c2f4;
+}
+form {
+background-color: #bdc1eb;
+padding: 20px;
+border-radius: 10px;
+max-width: 600px;
+margin: auto;
+box-shadow: 0 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    font-weight: bold;
+}
+form input[type="text"],
+form Input[type="email"],
+form select,
+form textarea {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+border-radius: 5px;
+border: 1px solid #054997;
+box-sizing: border-box;
+}
+form input[type="checkbox"],
+form input[type="radio"] {
+margin-right: 5px;
+}
+
+form button {
+background-color: #7ba3ee;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+form button:hover {
+background-color: #7ba3ee;
+}
+#contact p {
+border: 2px solid #7ba3ee;
+padding: 10px;
+border-radius: 5px;
+margin: 10px auto;
+width: max-content;
+}
+
+footer {
+background-color: #7ba3ee;
+color: white;
+text-align: center;
+padding: 10px;
+margin-top: 20px;
+}
